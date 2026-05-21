@@ -1,0 +1,191 @@
+LEVEL 1 — Basic Screening Questions
+
+These are asked in almost every fresher interview.
+
+HR + Introduction
+Questions
+Tell me about yourself.
+Why did you choose MCA?
+Why frontend/full stack development?
+What technologies are you learning?
+Explain your internship.
+What projects have you built?
+Why should we hire you?
+What are your strengths and weaknesses?
+Are you comfortable learning new technologies quickly?
+HTML Questions
+Basic
+What is HTML?
+Difference between HTML and HTML5?
+What are semantic tags?
+Difference between div and span?
+What is the purpose of forms?
+Difference between id and class?
+Intermediate
+What is local storage?
+Difference between session storage and cookies?
+What are meta tags?
+What is accessibility?
+CSS Questions
+Basic
+Difference between margin and padding?
+What is Flexbox?
+What is Grid?
+Difference between relative and absolute positioning?
+What is responsive design?
+Intermediate
+Difference between display:none and visibility:hidden
+What is z-index?
+What are media queries?
+What is specificity?
+LEVEL 2 — JavaScript Core (MOST IMPORTANT)
+
+This section decides many frontend fresher interviews.
+
+Beginner JS Questions
+Variables
+Difference between var, let, const
+What is scope?
+What is hoisting?
+Data Types
+Primitive vs non-primitive
+Difference between == and ===
+Functions
+What is a function?
+Arrow function vs normal function
+What is callback function?
+Arrays
+Difference between map, filter, forEach
+How to remove duplicates?
+How to reverse array/string?
+Objects
+What are objects?
+How to access object properties?
+Difference between object and array?
+LEVEL 3 — Intermediate JavaScript
+
+This is where companies filter strong candidates.
+
+Important Concepts
+Closures
+
+Very frequently asked.
+
+Question:
+
+What is closure in JavaScript?
+Event Loop
+What is synchronous vs asynchronous?
+What is event loop?
+What are promises?
+What is async/await?
+DOM
+What is DOM?
+Difference between innerHTML and textContent
+What is event bubbling?
+What is event delegation?
+Advanced Concepts
+What is destructuring?
+What is spread operator?
+What is rest operator?
+What is optional chaining?
+What is JSON?
+LEVEL 4 — Coding Round Questions
+
+These are common fresher coding tasks.
+
+Easy Problems
+String Problems
+Reverse string
+Palindrome
+Count vowels
+Find duplicate characters
+Array Problems
+Largest number
+Second largest
+Sum of array
+Remove duplicates
+Find missing number
+Logic Problems
+FizzBuzz
+Fibonacci series
+Prime number
+Factorial
+LEVEL 5 — React Questions
+
+Once you start React, these become important.
+
+React Basics
+Questions
+What is React?
+Why React is used?
+What is component?
+Functional vs class component?
+What is JSX?
+Hooks
+What is useState?
+What is useEffect?
+When does useEffect run?
+What is props?
+Difference between props and state?
+React Advanced
+What is virtual DOM?
+What is lifting state up?
+What is prop drilling?
+What is context API?
+What is routing?
+LEVEL 6 — Full Stack Questions
+
+For full-stack roles.
+
+Backend Basics
+What is API?
+Difference between GET and POST?
+What is REST API?
+What is JSON?
+What is Node.js?
+What is Express.js?
+Database
+What is SQL?
+Difference between SQL and NoSQL?
+What is primary key?
+What is foreign key?
+What is normalization?
+
+Since you're interested in PostgreSQL, expect these.
+
+LEVEL 7 — Project-Based Questions
+
+VERY IMPORTANT.
+
+Most freshers fail here because they cannot explain their own projects.
+
+Questions Interviewers Ask
+About Your Project
+Why did you build this project?
+What problems did you face?
+Explain project architecture.
+Which API did you use?
+How did frontend connect with backend?
+How did you store data?
+What improvements can you make?
+GitHub Questions
+Do you use Git?
+Difference between Git and GitHub?
+What is commit/push/pull?
+What is branch?
+LEVEL 8 — Advanced Fresher Questions
+
+Asked in better companies.
+
+Performance
+How to optimize website performance?
+What causes slow rendering?
+What is lazy loading?
+Security Basics
+What is authentication?
+Difference between authentication and authorization?
+Advanced JS
+What is prototype?
+What is this keyword?
+Difference between shallow copy and deep copy?
